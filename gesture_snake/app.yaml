@@ -1,0 +1,8 @@
+id: gesture_snake
+name: Gesture Snake
+name[zh]: 手势贪吃蛇
+version: 0.1.2
+icon: icon.png
+author: PineaCAM POC
+desc: Wave your hand left or right to steer a snake; fully on-device
+desc[zh]: 对着摄像头左右挥手控制贪吃蛇转向，纯端侧运行
